@@ -3,25 +3,23 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Etini LiveScores</title>
-<meta name="description" content="Live football scores and updates by Etini." />
-<meta name="theme-color" content="#38bdf8" />
-<meta name="mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="LiveScores" />
-<link rel="manifest" href="/manifest.json" />
-<link rel="apple-touch-icon" href="/icons/icon-192.png" />
-<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3159624027297418" crossorigin="anonymous"></script>
+<title>Livescores - Live Football Scores</title>
+<meta name="description" content="Live football scores, fixtures, results, standings and team news - fast, accurate and updated in real time." />
+<meta name="keywords" content="livescores, live football scores, soccer scores, football results, fixtures" />
+<meta name="author" content="Livescores" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://goodtime01.github.io/Livescores-/" />
+<meta name="theme-color" content="#0b1120" />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icons/livescore-192.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="icons/livescore-192.png" />
+<link rel="stylesheet" href="styles.css" />
 <script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      
+if ('serviceWorker' in navigator) {
+window.addEventListener('load', () => {
 navigator.serviceWorker.register('sw.js', { scope: './' })
-        .catch((err) => console.log('SW failed:', err));
-    });
-  }
+});
+}
 </script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
