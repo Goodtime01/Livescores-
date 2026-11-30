@@ -1,7 +1,8 @@
 {
   "name": "Etini LiveScores",
   "short_name": "LiveScores",
-  "start_url": "./index.html",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b1120",
   "theme_color": "#38bdf8",
