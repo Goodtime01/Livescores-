@@ -1,12 +1,15 @@
 {
+  "id": "/Livescores-/",
   "name": "Livescores - Live Football Scores",
   "short_name": "Livescores",
-  "description": "Live football scores, fixtures, results and standings",
-  "start_url": "./",
+  "description": "Live football scores, fixtures, results, standings and team news.",
+  "start_url": "/Livescores-/",
+  "scope": "/Livescores-/",
   "display": "standalone",
   "background_color": "#0b1120",
-  "theme_color": "#38bdf8",
+  "theme_color": "#0b1120",
   "orientation": "portrait",
+  "categories": ["sports"],
   "icons": [
     {
       "src": "icons/livescore-192.png",
@@ -19,6 +22,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icons/livescore-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
